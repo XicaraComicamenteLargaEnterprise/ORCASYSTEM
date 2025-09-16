@@ -1,0 +1,32 @@
+{
+  "name": "orca",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "app/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node app/server.js",
+    "dev": "nodemon app/server.js"
+  },
+  "dependencies": {
+    "@blend-capital/blend-sdk": "^3.2.1",
+    "@google-cloud/firestore": "^7.11.3",
+    "@google/genai": "^1.19.0",
+    "@stellar/stellar-sdk": "^14.1.1",
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "firebase": "^12.2.1",
+    "firebase-admin": "^13.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "description": "Credit analysis on Stellar: - Fetches account transactions from Horizon. - Computes monthly/overall metrics. - Optionally enriches with Blend positions (supply/borrow/backstop). - Builds a clear prompt and asks Gemini for a credit recommendation. - Utilities for oracle/token/price resolution.",
+  "author": "",
+  "license": "MIT"
+}
